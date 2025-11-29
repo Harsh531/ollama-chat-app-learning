@@ -1,0 +1,12 @@
+# Ignore node_modules in all subfolders
+**/node_modules/
+
+# Ignore .env files in all subfolders
+**/.env
+
+# Ignore client build output
+client/build
+
+# Ignore server logs
+server/logs
+
